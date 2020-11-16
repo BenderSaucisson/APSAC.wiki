@@ -1,10 +1,13 @@
-# Bien positionner ses fichiers venant de l'EyeTracker
+# Bien exporter les fichiers de l'Eye-tracker
 
 ### Vérifier que les plugins ( Blinks, Fixations, Surfaces (si utilisé)) sont actifs 
 ### Appuyer sur le bouton record pour avoir quelque chose à analyser
 ### Le record finit, commencer a l'analyser avec l'autre application (Pupil Player)
 ### Si une surface est utilisé alors bien l'initialiser avec son plugin et avec les bonnes dimensions
 ### Après avoir cliqué sur le bouton d'export rendez vous là où sont localisés vos fichiers exportés
+
+# Déplacer les fichiers de l'Eye_Tracker
+
 ### Rentrer dedans
 ### Déplacer 'info.player.json' vers 'APSAC/EyeTracker'
 ### Rentrer dans le dossier exports

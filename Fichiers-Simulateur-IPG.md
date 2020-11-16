@@ -1,0 +1,12 @@
+# Bien paramétrer sa simulation
+
+## 
+
+# Bien exporter les fichier du Simulateur IPG
+
+## Avant de commencer votre simulation, aller dans la section '' puis cliquer sur IPG Control
+## Dans la colonne à droite du graphique cocher tous les capteurs que vous devez utiliser
+## Après avoir finis votre simulation, (n'oubliez pas de cliquer sur le bouton 'save') clic droit sur le graphique et sélectionner exporter format csv
+## Garder ces paramètre là pour l'exportation puis dirigez vous vers l'emplacement du dossier
+
+# Déplacer le csv du simulateur IPG

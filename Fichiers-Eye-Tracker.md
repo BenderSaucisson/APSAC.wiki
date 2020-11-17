@@ -1,8 +1,10 @@
 # Bien exporter les fichiers de l'Eye-tracker
 
-### Vérifier que les plugins ( Blinks, Fixations, Surfaces (si utilisé)) sont actifs 
-### Appuyer sur le bouton record pour avoir quelque chose à analyser
-### Le record finit, commencer a l'analyser avec l'autre application (Pupil Player)
+### Vérifier que les plugins ( Blinks, Fixations, Surfaces (si utilisé)) sont actifs
+![OUI](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/1.png)
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/1.png)
+### Appuyer sur le bouton record (bouton R) pour avoir quelque chose à analyser
+### Le record finit, commencer a l'analyser (le chemin de l'exportation est précisé) avec l'autre application (Pupil Player)
 ### Si une surface est utilisé alors bien l'initialiser avec son plugin et avec les bonnes dimensions
 ### Après avoir cliqué sur le bouton d'export rendez vous là où sont localisés vos fichiers exportés
 

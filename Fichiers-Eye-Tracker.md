@@ -16,9 +16,16 @@
 # Déplacer les fichiers de l'Eye-Tracker
 
 ### Aller vers l'emplacement du dossier
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/8.png)
 ### Déplacer 'info.player.json' vers 'APSAC/EyeTracker' afin de remplacer celui déjà existant
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/9.png)
 ### Rentrer dans le dossier exports
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/10.png)
 ### Rentrer dans le dossier associé au moment que vous avez exporté
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/11.png)
 ### Déplacer 'blinks.csv', 'fixations.csv', 'gaze_positions.csv' et 'pupil_positions.csv' vers 'APSAC/EyeTracker/exports/001' afin de remplacer ceux déjà existant
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/12.png)
 ### Rentrer dans le dossier surfaces
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/13.png)
 ### Déplacer 'gaze_positions_on_surface_NomDeVotreSurface.csv' vers 'APSAC/EyeTracker/exports/001/surfaces' afin de remplacer celui déjà existant
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/Eye-Tracker/14.png)

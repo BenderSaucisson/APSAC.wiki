@@ -10,3 +10,9 @@
 ## Garder ces paramètre là pour l'exportation puis dirigez vous vers l'emplacement du dossier
 
 # Déplacer le csv du simulateur IPG
+
+## Déplacer le csv exporté vers l'emplacement "APSAC/SimulateurIPG/Donnée" puis supprimer celui déjà existant. (Desktop.csv)
+
+# Récupérer et déplacer le fichier log
+
+## Retourner sur l'application du simulateur

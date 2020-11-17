@@ -6,12 +6,12 @@
 ### Si une surface est utilisé alors bien l'initialiser avec son plugin et avec les bonnes dimensions
 ### Après avoir cliqué sur le bouton d'export rendez vous là où sont localisés vos fichiers exportés
 
-# Déplacer les fichiers de l'Eye_Tracker
+# Déplacer les fichiers de l'Eye-Tracker
 
-### Rentrer dedans
-### Déplacer 'info.player.json' vers 'APSAC/EyeTracker'
+### Aller vers l'emplacement du dossier
+### Déplacer 'info.player.json' vers 'APSAC/EyeTracker' afin de remplacer celui déjà existant
 ### Rentrer dans le dossier exports
-### Rentrer dans le dossier associé au moment que vous exporté
-### Déplacer 'blinks.csv', 'fixations.csv', 'gaze_positions.csv' et 'pupil_positions.csv' vers 'APSAC/EyeTracker/exports/001'
+### Rentrer dans le dossier associé au moment que vous avez exporté
+### Déplacer 'blinks.csv', 'fixations.csv', 'gaze_positions.csv' et 'pupil_positions.csv' vers 'APSAC/EyeTracker/exports/001' afin de remplacer ceux déjà existant
 ### Rentrer dans le dossier surfaces
-### Déplacer 'gaze_positions_on_surface_NomDeVotreSurface.csv' vers 'APSAC/EyeTracker/exports/001/surfaces'
+### Déplacer 'gaze_positions_on_surface_NomDeVotreSurface.csv' vers 'APSAC/EyeTracker/exports/001/surfaces' afin de remplacer celui déjà existant

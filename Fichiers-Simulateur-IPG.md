@@ -34,4 +34,11 @@
 
 # Récupérer et déplacer le fichier log
 
-### Retourner sur l'application du simulateur
+### Retourner sur l'application du simulateur puis appuyer sur Ctrl+L
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/simulateurIPG/d.png)
+### Repérer le nom du fichier de log encadré en rouge. On en aura besoin.
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/simulateurIPG/e.png)
+### Dans votre gestionnaire de dossier aller au chemin suivant:"C:(ou autre espace disque)/CM_Project/[...]_Features_[...]/SimOutput/rt1/Log/NomDuFichierLog"
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/simulateurIPG/o.png)
+### Déplacer ce fichier log dans l'emplacement adéquat. 
+![](https://github.com/BenderSaucisson/APSAC/blob/master/imageTuto/simulateurIPG/p.png)
